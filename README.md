@@ -4,7 +4,13 @@ Your smol agent lives in a smol home <3
 
 that home is [here](sandbox.ts) that way it can safely change files without corrupting your device!
 
-`bun run agent`
+```
+# first you need smol machines for the agent's home (macOS + Linux)
+curl -sSL https://smolmachines.com/install.sh | bash
+
+# Then you can start it!
+bun run agent
+```
 
 ### Get to know your smol agent
 
