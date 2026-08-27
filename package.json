@@ -1,0 +1,19 @@
+{
+  "name": "smol-agent",
+  "scripts": {
+    "agent": "bun run index.ts"
+  },
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "zod": "^4.4.3",
+    "@anthropic-ai/sdk": "^0.121.0"
+  }
+}
