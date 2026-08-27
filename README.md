@@ -1,12 +1,13 @@
 ## Your own very smol agent 🐤
 
-Your smol agent lives in a smol home <3
-
-that home is [here](sandbox.ts) that way it can safely change files without corrupting your device!
+Your smol agent lives in a smol home right [here](sandbox.ts) that way it can safely change files without corrupting your device!
 
 ```
 # first you need smol machines for the agent's home (macOS + Linux)
 curl -sSL https://smolmachines.com/install.sh | bash
+
+# and an anthropic key
+echo 'ANTHROPIC_API_KEY=sk-ant-...' > .env
 
 # Then you can start it!
 bun run agent

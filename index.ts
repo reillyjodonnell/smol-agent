@@ -11,6 +11,18 @@ import {
 // `git diff`, commit it, push it, make it yours.
 const agentSourceDirectory = join(import.meta.dir, "agent");
 
+// Checked before anything is created, so a missing key costs you an error
+// rather than an orphaned VM.
+if (!process.env.ANTHROPIC_API_KEY) {
+  console.error(
+    "ANTHROPIC_API_KEY is required.\n" +
+      "Put it in a .env file next to this one:\n\n" +
+      "  echo 'ANTHROPIC_API_KEY=sk-ant-...' > .env\n",
+  );
+
+  process.exit(1);
+}
+
 const sandbox = await ensureSandbox(agentSourceDirectory);
 
 try {
